@@ -1,0 +1,23 @@
+# Byte-compiled / Python stuff
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Pipenv / Poetry
+Pipfile.lock
+poetry.lock
